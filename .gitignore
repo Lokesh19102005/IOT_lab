@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pcap
+output.txt
+test.txt
+interfaces.txt
+temp_capture.pcap
+
+# Sensitive
+*.crt
+*.key
+*.pem
